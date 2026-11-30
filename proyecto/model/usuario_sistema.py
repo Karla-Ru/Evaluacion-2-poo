@@ -213,6 +213,12 @@ def autenticar_usuario(nombre_usuario: str, clave: str):
         #COMPROBAR CONTRASEÑA
         clave_valida = verificar_hash(clave, clave_hash)
 
+        print("[DEBUG] Usuario encontrado:", nombre)
+        print("[DEBUG] Tipo de usuario:", tipo)
+        print("[DEBUG] Cuenta activa:", activo)
+        print("[DEBUG] Hash reconocido:", bool(clave_hash))
+        print("[DEBUG] Contraseña válida:", clave_valida)
+
         if clave_valida:
 
             #MIGRAR HASHES BCRYPT ANTIGUOS A ARGON2ID
